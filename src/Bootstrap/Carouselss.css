@@ -1,0 +1,7 @@
+.custom-img{
+    border: 10px solid darkgoldenrod;
+    border-radius: 300px;
+    height: 100px;
+    object-fit: cover;
+
+}
